@@ -10,6 +10,7 @@ app/
   shared/api.ts         → fetch functions
 
 
+
 __tests__/
 
   MoviesClient.test.tsx → Jest unit tests
