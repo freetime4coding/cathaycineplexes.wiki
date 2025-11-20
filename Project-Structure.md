@@ -3,7 +3,9 @@
 
 app/
 > MoviesClient.tsx      → main movie list component
+
 > detail/[id]/page.tsx  → movie details page
+
 > shared/api.ts         → fetch functions
 
 
