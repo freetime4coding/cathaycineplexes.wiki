@@ -1,7 +1,7 @@
 Home
 
-|–– Getting Started
+> Getting Started
 
-|–– Project Structure
+> Project Structure
 
-|–– Testing Guide (MoviesClient.test.tsx)
+> Testing Guide (MoviesClient.test.tsx)
